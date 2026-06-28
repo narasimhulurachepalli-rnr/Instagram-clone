@@ -1,0 +1,128 @@
+/* Reset default margins and set font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: #fafafa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+}
+
+/* Common box styles */
+.login-box, .signup-box {
+    background-color: #ffffff;
+    border: 1px solid #dbdbdb;
+    border-radius: 1px;
+    padding: 40px 30px;
+    text-align: center;
+}
+
+.signup-box {
+    padding: 20px;
+    font-size: 14px;
+}
+
+.signup-box a {
+    color: #0095f6;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Logo styling */
+.logo h1 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    font-weight: 500;
+}
+
+/* Form layout */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 9px 8px;
+    background: #fafafa;
+    border: 1px solid #dbdbdb;
+    border-radius: 3px;
+    font-size: 12px;
+    outline: none;
+}
+
+.login-form input:focus {
+    border-color: #a8a8a8;
+}
+
+.login-btn {
+    background-color: #4cb5f9; /* Initial faded blue look */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 5px 0;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.login-btn:hover {
+    background-color: #0095f6; /* Deeper blue on hover */
+}
+
+/* Visual divider line */
+.divider {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.divider .line {
+    flex: 1;
+    height: 1px;
+    background-color: #dbdbdb;
+}
+
+.divider p {
+    color: #8e8e8e;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 0 18px;
+}
+
+/* Alternate login options */
+.alt-login {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.fb-login {
+    color: #385185;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.forgot-pass {
+    color: #00376b;
+    text-decoration: none;
+    font-size: 12px;
+}
